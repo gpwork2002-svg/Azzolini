@@ -108,7 +108,7 @@ def home():
 <ul class="news">
 <li><b>12/2026</b> The Vaults are open! Photographs, papers and my CV.</li>
 <li><b>2026</b> <a href="papers/">Communication as Catalyst</a>, my senior thesis on psilocybin therapy.</li>
-<li><b>2024</b> <i>Entheogen</i>, solo show at the Martin Wong Gallery, SF State.</li>
+<li><b>1/2025</b> <i>Luzon</i>, solo show at the Martin Wong Gallery, SF State.</li>
 <li><b>2024</b> <a href="papers/#writing">The Modern Alchemist</a>, on wet plate, for <i>Tools of Time</i>.</li>
 </ul>
 <hr class="hr">
@@ -418,7 +418,7 @@ def about():
 <p>Gabriel Azzolini Paiva is a photographer, researcher, and archivist based in the San Francisco Bay Area, where he grew up. His work centers on the history and culture of psychedelics, and on keeping that history alive as the field changes.</p>
 <p>At the Terence McKenna Archive, Gabriel digitizes and preserves Terence McKenna's journals, correspondence, photographs, and manuscripts from 1965 to 1999, making them available for research for years to come.</p></div></div>
 <p>Gabriel was part of the inaugural cohort of the B.S. in Psychedelic Studies at the California Institute of Integral Studies. His research has explored psilocybin-assisted therapy, the pharmacology and Mazatec ritual context of Salvia divinorum, and psychedelic policy in California. His senior thesis, "Communication as Catalyst," looked at how therapists talk with patients before, during, and after psilocybin therapy.</p>
-<p>Before CIIS, Gabriel trained as a photographer, and he has spent ten years working in analog and historic processes, including wet plate collodion, kallitype, and large-format film. He earned an A.A. in Photography at Diablo Valley College, where two of his works were acquired into the permanent collection, and studied studio art at San Francisco State University, where his solo exhibition <i>Entheogen</i> showed at the Martin Wong Gallery in 2024. He has written about historic processes for Camera West's <i>Tools of Time</i>, and his photographs have appeared in <i>Float</i>, <i>Pepper</i>, <i>Olney</i>, and <i>Uncoiled</i>.</p>
+<p>Before CIIS, Gabriel trained as a photographer, and he has spent ten years working in analog and historic processes, including wet plate collodion, kallitype, and large-format film. He earned an A.A. in Photography at Diablo Valley College, where two of his works were acquired into the permanent collection, and studied studio art at San Francisco State University, where his solo exhibition <i>Luzon</i> showed at the Martin Wong Gallery in January 2025. He has written about historic processes for Camera West's <i>Tools of Time</i>, and his photographs have appeared in <i>Float</i>, <i>Pepper</i>, <i>Olney</i>, and <i>Uncoiled</i>.</p>
 <p>Gabriel believes art and culture are how ideas about consciousness reach people, and that the field's history deserves the same care as its science.</p>
 <p class="small"><a href="../cv/">See the CV &gt;&gt;</a> &nbsp;|&nbsp; <a href="../contact/">Get in touch &gt;&gt;</a></p>"""
     page("about/index.html", "About", body, active="About Me")
@@ -438,7 +438,7 @@ def cv():
 <p><b>Camera West</b>, Event Coordinator, Workshop Lead &amp; Product Photographer <span class="when">2023 to 2025</span><br>Events and workshops, product photography, and photo archive management.</p>
 <p><b>Diablo Valley College</b>, Darkroom Teaching Assistant <span class="when">2022 to 2023</span></p>
 <h2>Exhibitions</h2>
-<ul><li><i>Entheogen</i>, solo exhibition, Martin Wong Gallery, San Francisco State University, 2024</li>
+<ul><li><i>Luzon</i>, solo exhibition, Martin Wong Gallery, San Francisco State University, January 2025</li>
 <li><i>You're Still Young</i>, group exhibition, YSY Gallery, San Francisco, 2024</li>
 <li>Group exhibition, Stillwell Gallery, San Francisco State University, 2024</li>
 <li>Student art exhibitions, Diablo Valley College, 2022 and 2023</li></ul>

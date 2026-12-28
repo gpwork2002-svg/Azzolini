@@ -7,7 +7,18 @@ const path = require('path');
   const p = await b.newPage();
   const cv = path.resolve(__dirname, '../site/cv/index.html');
   await p.goto('file://' + cv);
+  // The PDF stands alone: name on top, no links that only make sense on the site.
+  await p.evaluate(() => {
+    document.title = 'Gabriel Azzolini Paiva - CV';
+    const h = document.querySelector('main h1');
+    h.textContent = 'Gabriel Azzolini Paiva';
+    h.insertAdjacentHTML('afterend', '<p style="margin:0 0 4px"><b>Curriculum Vitae</b></p>');
+    const dl = document.querySelector('main a[href$=".pdf"]');
+    if (dl.previousSibling) dl.previousSibling.remove();
+    dl.remove();
+    document.querySelector('.cv a[href="../papers/"]').closest('p').remove();
+  });
   await p.pdf({ path: path.resolve(__dirname, '../site/cv/gabriel-azzolini-paiva-cv.pdf'), format: 'Letter',
-    margin: { top: '0.6in', bottom: '0.6in', left: '0.7in', right: '0.7in' }, printBackground: false });
+    margin: { top: '0.4in', bottom: '0.4in', left: '0.4in', right: '0.4in' }, printBackground: false });
   await b.close();
 })();

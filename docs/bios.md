@@ -26,7 +26,7 @@ Before CIIS, Gabriel trained as a photographer, and he has spent ten years worki
 historic processes, including wet plate collodion, kallitype, and large-format film. He earned an
 A.A. in Photography at Diablo Valley College, where two of his works were acquired into the permanent
 collection, and studied studio art at San Francisco State University, where his solo exhibition
-*Entheogen* showed at the Martin Wong Gallery in 2024. He has written about historic processes for
+*Luzon* showed at the Martin Wong Gallery in January 2025. He has written about historic processes for
 Camera West's *Tools of Time*, and his photographs have appeared in *Float*, *Pepper*, *Olney*, and
 *Uncoiled*.
 
