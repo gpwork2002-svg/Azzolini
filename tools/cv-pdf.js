@@ -18,7 +18,7 @@ const path = require('path');
     dl.remove();
     document.querySelector('.cv a[href="../papers/"]').closest('p').remove();
   });
-  await p.pdf({ path: path.resolve(__dirname, '../site/cv/gabriel-azzolini-paiva-cv.pdf'), format: 'Letter',
+  await p.pdf({ path: path.resolve(__dirname, '../site/cv/gabriel-azzolini-paiva-cv.pdf'), format: 'Letter', scale: 0.96, // keeps it to one page
     margin: { top: '0.4in', bottom: '0.4in', left: '0.4in', right: '0.4in' }, printBackground: false });
   await b.close();
 })();
