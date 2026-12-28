@@ -49,7 +49,7 @@ Art and culture are "the way to connect to masses and create exponential change.
 - **Master CV (2026)** — source of truth for facts.
 - **Folder "Gabriel Paiva — Portfolio, Research & CV"** — portfolio deck, Entheogen exhibition
   statement, CV PDFs, COFAM work samples.
-- **Photography**: Entheogen (solo show, Martin Wong Gallery, SFSU 2024), Oscitation, Miasma,
+- **Photography**: Luzon (solo show, Martin Wong Gallery, SFSU, January 2025), Entheogen, Oscitation, Miasma,
   Province, Westward Veins; wet plate, tintype, kallitype, 4x5/8x10. Two works in DVC permanent
   collection; Presidential Art Award 2022, 2023.
 - **Writing/features**: "The Modern Alchemist" (wet plate; kallitypes) for Camera West's Tools of
@@ -130,7 +130,7 @@ product shots sit beside fine art, About page is thin.
 
 ## Open questions
 - Photo series details: Gabriel is correcting them in the Google Sheet "Website photo list (edit me)" (https://docs.google.com/spreadsheets/d/1z2OchlfpaFA6KPSLRvdrEnc5ABMMuCUnvX4CCsJce9s). Rebuild content/photographs.json from it.
-- Luzon vs Philippines vs Province: Gabriel thinks "Luzon" was the Martin Wong Gallery show name, but the Master CV lists the Martin Wong solo show as Entheogen. Confirm.
+- Luzon vs Philippines vs Province: settled 2026-12-27, Gabriel confirmed the Martin Wong Gallery solo show was "Luzon", January 2025 (not Entheogen, 2024). Site and Master CV corrected. Still open: how the series names relate.
 - Entheogen series: which photos? No folder or file named Entheogen or Luzon in Desktop/Website/Photos for Website.
 - More photos plus academic material (CIIS, internships) wanted on the site: pick from the photo folder.
 - Webring and Links page: Gabriel unsure; Claude to propose a list.
