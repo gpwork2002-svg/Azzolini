@@ -55,8 +55,13 @@ Art and culture are "the way to connect to masses and create exponential change.
   images underneath.
 - Proposal (not yet confirmed): gp.canna commercial cannabis work lives elsewhere (own site or
   one CV line), not as a main section.
+- Photo picker (Dec 29, 2026): Gabriel goes through all their photos in the private "Photo picks" page and marks
+  feature / keep / out. It holds 1,327 photos (577 already marked, 750 newly added, 82 from the Philippines).
+  Originals are never moved, edited or deleted. Choose site photos from these marks.
 
 ## Open questions
+- Photo picker: the Mac, 323 Drive files over 10 MB, and 59 damaged Drive files (originals on a USB stick or
+  camera card) are not in it yet. Which "not sure these are yours" photos did Gabriel take?
 - Is gabrielpaiva.net still live / who hosts it? (Couldn't reach it from the cloud session.)
 - Look & feel: zine / archive-catalog / early-web — or a blend?
 - How Post-Dose appears on the site (link out, section, or its own site later).
