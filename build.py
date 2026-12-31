@@ -19,12 +19,11 @@ UPDATED = "12/21/2026"
 E = html.escape
 
 NAV = [("Home", ""), ("Photographs", "photographs/"), ("Papers", "papers/"),
-       ("The Archive", "archive/"), ("Commissions", "commissions/"), ("Field Notes", "field-notes/"),
+       ("Commissions", "commissions/"), ("Field Notes", "field-notes/"),
        ("About Me", "about/"), ("My CV", "cv/"), ("Guestbook", "guestbook/"), ("Links", "links/"),
        ("Contact", "contact/")]
 
-TICKER = ("*** Now: digitizing the Terence McKenna Archive "
-          "*** In the darkroom: new wet plates this winter *** Say hello in the guestbook ***")
+TICKER = ("*** In the darkroom: new wet plates this winter *** Say hello in the guestbook ***")
 
 
 def page(path, title, body, active=None, ticker=TICKER, desc=None):
@@ -47,7 +46,7 @@ def page(path, title, body, active=None, ticker=TICKER, desc=None):
 <a class="skip" href="#main">Skip to content</a>
 <div class="wrap"><div class="pg">
 <header class="top"><a href="{r}"><p class="title">The Vaults of<br>Gabriel Azzolini Paiva</p></a>
-<p>Photographs ~ Papers ~ The Archive ~ Est. 2026</p></header>
+<p>Photographs ~ Papers ~ Est. 2026</p></header>
 <div class="mq" aria-hidden="true"><span>{E(ticker)}</span></div>
 <div class="cols">
 <aside class="side"><h2>~ NAVIGATE ~</h2><nav aria-label="Main">{nav}</nav>
@@ -97,12 +96,7 @@ def home():
     body = f"""<div class="welcome"><div><img class="bev" src="img/oscitation-1-500.jpg" alt="Tintype portrait of a person with long fair hair, mid-yawn"><p class="cap">Oscitation, 2024</p></div>
 <div><h1>Welcome to my homepage!</h1>
 <p><b>Gabriel Azzolini Paiva</b> is a photographer, researcher, and archivist based in the San Francisco Bay Area, where he grew up. His work centers on the history and culture of psychedelics, and on keeping that history alive as the field changes.</p>
-<p>He digitizes Terence McKenna's journals, letters and photographs at the <a href="archive/">Terence McKenna Archive</a>, and has spent ten years in wet plate collodion, kallitype and large-format film. <a href="about/">Read more &gt;&gt;</a></p></div></div>
-<hr class="hr">
-<h2>Where I am now</h2>
-<div class="now">
-<a class="nowbox bev" style="grid-column:1/-1" href="archive/"><b>Terence McKenna Archive</b><span>Photography &amp; Digitization Intern, Lux Natura, San Francisco. Since December 2025.</span><span>Digitizing journals, letters, photographs and manuscripts from 1965 to 1999 for preservation and research.</span><em>More about this work &gt;&gt;</em></a>
-</div>
+<p>He digitizes Terence McKenna's journals, letters and photographs at the Terence McKenna Archive, and has spent ten years in wet plate collodion, kallitype and large-format film. <a href="about/">Read more &gt;&gt;</a></p></div></div>
 <hr class="hr">
 <h2>What's New?</h2>
 <ul class="news">
@@ -382,15 +376,6 @@ def papers():
     page("papers/index.html", "Papers", body, active="Papers")
 
 
-def archive():
-    body = """<p class="crumb">You are here: <a href="../">Home</a> &gt; <b>The Archive</b></p>
-<h1>Archive Work</h1>
-<h2>The Terence McKenna Archive</h2>
-<p><b>Photography &amp; Digitization Intern</b>, Lux Natura, San Francisco. December 2025 to now. Supervised by Klea McKenna.</p>
-<p>I digitize fragile primary-source material from 1965 to 1999: journals, correspondence, vintage photographic prints and manuscripts. Each piece becomes an uncompressed preservation master and an access copy, so it can be kept and studied for years to come.</p>
-<p>The work also covers careful handling, file structure, descriptive metadata and quality control, plus reconciling a donor accession against the master inventory and auditing the 458-item audio catalogue.</p>
-"""
-    page("archive/index.html", "The Archive", body, active="The Archive")
 
 
 def commissions():
@@ -502,7 +487,7 @@ if __name__ == "__main__":
             os.remove(full)
         elif os.path.isdir(full) and f not in ("img",):
             shutil.rmtree(full)
-    home(); photographs(); papers(); archive(); commissions(); field_notes()
+    home(); photographs(); papers(); commissions(); field_notes()
     about(); cv(); guestbook(); links(); contact(); notfound()
     # the CV PDF lives in cv/, which the clean step above removes, so remake it
     import subprocess
